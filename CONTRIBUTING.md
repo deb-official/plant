@@ -25,3 +25,19 @@ pytest -m smoke         # the five stages on a tiny model (CPU, a few minutes)
 ```
 
 Never add data, model outputs or anything derived from credentialed datasets (MIMIC-III, MIMIC-IV) to the repository.
+
+## How this repository is maintained
+
+- **One repository, one branch.** All development happens here, on `main`. Work in progress lives on short-lived
+  branches and is merged once it is tested and documented.
+- **Where things go.** Entry points in `scripts/`, the library in `xcube/`, runnable experiment sets in
+  `experiments/`, guides and one document per design path in `docs/`, results on public data in `results/`, tests in
+  `tests/`. [`docs/pipeline.md`](docs/pipeline.md) maps every concept to its code; keep it current when code moves.
+- **This is the live version.** The repository documents what the current code does. When a stage, a loss or a
+  protocol changes, update the guides in the same change.
+- **Comparisons on test data** are fixed in a pre-registration under `docs/preregistrations/` before the test is
+  scored, and the outcome is added to the same document.
+- **Private working files.** A maintainer's clone may hold a `local/` folder (notes, drafts, site-specific job
+  scripts). Git ignores it and nothing in it is ever committed. If your clone has one, read `local/README.md` first.
+- **Nothing site-specific in tracked files:** no absolute paths, user names, cluster accounts or credentials. Runners
+  take every location from the environment (`XCUBE_HOME`, `OUT_BASE`, `BASE`, ...).
