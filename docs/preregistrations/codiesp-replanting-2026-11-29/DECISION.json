@@ -1,0 +1,115 @@
+{
+ "mistral": {
+  "seeds": 7,
+  "stored_plant_d": 30.76,
+  "replant_d": 22.89,
+  "replant_gamma": 1.0,
+  "replant_d_gamma05": 21.37,
+  "replant_d_gamma1": 22.89,
+  "stored_plant_noD": 24.14,
+  "replant_noD": 15.4,
+  "by_group": {
+   "never": {
+    "stored_plant_d": 23.9,
+    "replant_d": 23.9,
+    "stored_plant_noD": 1.13,
+    "replant_noD": 0.77
+   },
+   "1-7": {
+    "stored_plant_d": 14.8,
+    "replant_d": 13.1,
+    "stored_plant_noD": 4.73,
+    "replant_noD": 2.71
+   },
+   "8+": {
+    "stored_plant_d": 48.63,
+    "replant_d": 33.53,
+    "stored_plant_noD": 46.21,
+    "replant_noD": 28.11
+   },
+   "all": {
+    "stored_plant_d": 30.76,
+    "replant_d": 22.89,
+    "stored_plant_noD": 24.14,
+    "replant_noD": 15.4
+   }
+  },
+  "per_seed_all": {
+   "stored_plant_d": [
+    29.8,
+    31.7,
+    30.3,
+    31.4,
+    30.3,
+    30.2,
+    31.6
+   ],
+   "replant_d": [
+    21.3,
+    22.7,
+    20.2,
+    25.9,
+    25.3,
+    22.2,
+    22.6
+   ]
+  },
+  "replant_wins": false
+ },
+ "llama": {
+  "seeds": 5,
+  "stored_plant_d": 30.64,
+  "replant_d": 27.18,
+  "replant_gamma": 1.0,
+  "replant_d_gamma05": 26.26,
+  "replant_d_gamma1": 27.18,
+  "stored_plant_noD": 23.66,
+  "replant_noD": 20.02,
+  "by_group": {
+   "never": {
+    "stored_plant_d": 24.5,
+    "replant_d": 24.5,
+    "stored_plant_noD": 1.12,
+    "replant_noD": 1.1
+   },
+   "1-7": {
+    "stored_plant_d": 16.28,
+    "replant_d": 15.98,
+    "stored_plant_noD": 5.08,
+    "replant_noD": 4.0
+   },
+   "8+": {
+    "stored_plant_d": 46.28,
+    "replant_d": 38.2,
+    "stored_plant_noD": 41.74,
+    "replant_noD": 32.7
+   },
+   "all": {
+    "stored_plant_d": 30.64,
+    "replant_d": 27.18,
+    "stored_plant_noD": 23.66,
+    "replant_noD": 20.02
+   }
+  },
+  "per_seed_all": {
+   "stored_plant_d": [
+    30.5,
+    27.2,
+    33.0,
+    32.4,
+    30.1
+   ],
+   "replant_d": [
+    24.7,
+    25.7,
+    26.7,
+    28.2,
+    30.6
+   ]
+  },
+  "replant_wins": false
+ },
+ "decision": "KEEP",
+ "written": "2026-11-29 16:50:41 EST",
+ "prereg_md5": "375ac49fbe5820e06dfe8b3627beb1f4"
+}

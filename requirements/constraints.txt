@@ -1,0 +1,35 @@
+# The tested environment (Python 3.11 and 3.12, CUDA 12.x): exact versions of the packages that matter. fastcore 2.3.0
+# needs Python >= 3.11; on 3.10 use fastcore 2.2.50 and regex 2026.9.29 instead (the seven CodiEsp seeds ran on 3.10).
+# Install torch first for your CUDA, then:  pip install -e . -c requirements/constraints.txt
+
+accelerate==1.15.0
+bitsandbytes==0.50.2
+datasets==5.0.1
+dill==0.4.1
+fastai==2.8.12
+fastcore==2.3.0
+fastdownload==0.0.8
+fastprogress==1.1.6
+fsspec==2024.3.1
+hf-xet==1.8.0
+huggingface_hub==0.36.2
+multiprocess==0.70.19
+numpy==1.26.0
+pandas==2.3.3
+peft==0.21.3
+ptranking==0.0.5
+pyarrow==25.0.1
+regex==2026.11.25
+safetensors==0.8.0
+scikit-learn==1.7.2
+scipy==1.15.3
+sentence-transformers==5.7.0
+sentencepiece==0.2.3
+tiktoken==0.14.0
+tokenizers==0.21.4
+torch==2.7.0
+torchmetrics==1.9.0
+torchvision==0.22.0
+transformers==4.51.3
+triton==3.3.0
+xxhash==4.1.0

@@ -1,0 +1,1010 @@
+{
+ "csv": "data/codiesp_icd10_full.csv",
+ "test_cases": 250,
+ "systems": {
+  "mistral7b": {
+   "seeds": 7,
+   "runs": [
+    {
+     "baseline": "tmp_codiesp_s1/CODIESP/codiesp_icd10_classify_mistral7b_s1",
+     "PLANT": "tmp_codiesp_s1/CODIESP/codiesp_icd10_plantclassify_mistral7b_s1",
+     "baseline + D": "runs/mistral7b_s1/CODIESP/codiesp_icd10_classify_mistral7b_s1_pd",
+     "PLANT-D": "runs/mistral7b_s1/CODIESP/codiesp_icd10_plantclassify_mistral7b_s1_pd"
+    },
+    {
+     "baseline": "tmp_codiesp_s2/CODIESP/codiesp_icd10_classify_mistral7b_s2",
+     "PLANT": "tmp_codiesp_s2/CODIESP/codiesp_icd10_plantclassify_mistral7b_s2",
+     "baseline + D": "runs/mistral7b_s2/CODIESP/codiesp_icd10_classify_mistral7b_s2_pd",
+     "PLANT-D": "runs/mistral7b_s2/CODIESP/codiesp_icd10_plantclassify_mistral7b_s2_pd"
+    },
+    {
+     "baseline": "tmp_codiesp_s3/CODIESP/codiesp_icd10_classify_mistral7b_s3",
+     "PLANT": "tmp_codiesp_s3/CODIESP/codiesp_icd10_plantclassify_mistral7b_s3",
+     "baseline + D": "runs/mistral7b_s3/CODIESP/codiesp_icd10_classify_mistral7b_s3_pd",
+     "PLANT-D": "runs/mistral7b_s3/CODIESP/codiesp_icd10_plantclassify_mistral7b_s3_pd"
+    },
+    {
+     "baseline": "tmp_codiesp_s4/CODIESP/codiesp_icd10_classify_mistral7b_s4",
+     "PLANT": "tmp_codiesp_s4/CODIESP/codiesp_icd10_plantclassify_mistral7b_s4",
+     "baseline + D": "runs/mistral7b_s4/CODIESP/codiesp_icd10_classify_mistral7b_s4_pd",
+     "PLANT-D": "runs/mistral7b_s4/CODIESP/codiesp_icd10_plantclassify_mistral7b_s4_pd"
+    },
+    {
+     "baseline": "tmp_codiesp_s5/CODIESP/codiesp_icd10_classify_mistral7b_s5",
+     "PLANT": "tmp_codiesp_s5/CODIESP/codiesp_icd10_plantclassify_mistral7b_s5",
+     "baseline + D": "runs/mistral7b_s5/CODIESP/codiesp_icd10_classify_mistral7b_s5_pd",
+     "PLANT-D": "runs/mistral7b_s5/CODIESP/codiesp_icd10_plantclassify_mistral7b_s5_pd"
+    },
+    {
+     "baseline": "tmp_codiesp_s6/CODIESP/codiesp_icd10_classify_mistral7b_s6",
+     "PLANT": "tmp_codiesp_s6/CODIESP/codiesp_icd10_plantclassify_mistral7b_s6",
+     "baseline + D": "runs/mistral7b_s6/CODIESP/codiesp_icd10_classify_mistral7b_s6_pd",
+     "PLANT-D": "runs/mistral7b_s6/CODIESP/codiesp_icd10_plantclassify_mistral7b_s6_pd"
+    },
+    {
+     "baseline": "tmp_codiesp_s7/CODIESP/codiesp_icd10_classify_mistral7b_s7",
+     "PLANT": "tmp_codiesp_s7/CODIESP/codiesp_icd10_plantclassify_mistral7b_s7",
+     "baseline + D": "runs/mistral7b_s7/CODIESP/codiesp_icd10_classify_mistral7b_s7_pd",
+     "PLANT-D": "runs/mistral7b_s7/CODIESP/codiesp_icd10_plantclassify_mistral7b_s7_pd"
+    }
+   ],
+   "tf": "RQ6-CODIESP-2026-11-25/box-e-trainfree/box/tf_codiesp/scores_Mistral-7B-Instruct-v0-3_few.npz",
+   "scores": {
+    "baseline": {
+     "never seen": {
+      "mean": 0.6198738928680221,
+      "per_seed": [
+       0.61,
+       0.24,
+       0.29,
+       0.85,
+       1.26,
+       0.56,
+       0.53
+      ]
+     },
+     "seen 1-7": {
+      "mean": 9.078418181281549,
+      "per_seed": [
+       9.54,
+       11.09,
+       8.45,
+       8.64,
+       6.91,
+       8.63,
+       10.3
+      ]
+     },
+     "seen 8+": {
+      "mean": 34.78072168912675,
+      "per_seed": [
+       34.44,
+       36.27,
+       32.52,
+       33.09,
+       34.69,
+       36.26,
+       36.19
+      ]
+     },
+     "seen 8-49": {
+      "mean": 29.715452808940203,
+      "per_seed": [
+       29.48,
+       30.86,
+       27.79,
+       28.58,
+       29.92,
+       28.39,
+       32.99
+      ]
+     },
+     "seen 50-199": {
+      "mean": 51.91216382926227,
+      "per_seed": [
+       51.14,
+       52.4,
+       49.43,
+       49.85,
+       49.43,
+       55.94,
+       55.19
+      ]
+     },
+     "seen 200+": {
+      "mean": null,
+      "per_seed": []
+     },
+     "all": {
+      "mean": 23.000128634392514,
+      "per_seed": [
+       21.6,
+       24.27,
+       20.99,
+       22.0,
+       23.33,
+       24.9,
+       23.91
+      ]
+     },
+     "seen once": {
+      "mean": 1.5775435857403068,
+      "per_seed": [
+       1.25,
+       3.57,
+       1.57,
+       1.61,
+       0.91,
+       1.48,
+       0.66
+      ]
+     },
+     "seen 2-7": {
+      "mean": 10.799539315067264,
+      "per_seed": [
+       11.6,
+       13.57,
+       9.42,
+       10.47,
+       8.02,
+       10.17,
+       12.35
+      ]
+     }
+    },
+    "baseline + D": {
+     "never seen": {
+      "mean": 21.28103631528289,
+      "per_seed": [
+       21.28,
+       21.28,
+       21.28,
+       21.28,
+       21.28,
+       21.28,
+       21.28
+      ]
+     },
+     "seen 1-7": {
+      "mean": 16.352498317043395,
+      "per_seed": [
+       16.68,
+       17.8,
+       16.39,
+       16.41,
+       14.3,
+       15.58,
+       17.3
+      ]
+     },
+     "seen 8+": {
+      "mean": 40.05415506882245,
+      "per_seed": [
+       40.23,
+       41.01,
+       38.38,
+       38.79,
+       38.75,
+       42.03,
+       41.19
+      ]
+     },
+     "seen 8-49": {
+      "mean": 37.45864838262423,
+      "per_seed": [
+       36.84,
+       38.54,
+       36.48,
+       38.07,
+       35.4,
+       37.94,
+       38.94
+      ]
+     },
+     "seen 50-199": {
+      "mean": 54.331359486799904,
+      "per_seed": [
+       54.65,
+       56.28,
+       52.78,
+       53.62,
+       51.11,
+       56.95,
+       54.93
+      ]
+     },
+     "seen 200+": {
+      "mean": null,
+      "per_seed": []
+     },
+     "all": {
+      "mean": 28.180809036793136,
+      "per_seed": [
+       27.5,
+       29.39,
+       26.89,
+       28.17,
+       27.51,
+       29.09,
+       28.71
+      ]
+     },
+     "seen once": {
+      "mean": 10.260863908404891,
+      "per_seed": [
+       8.69,
+       12.15,
+       9.39,
+       10.54,
+       10.92,
+       10.54,
+       9.58
+      ]
+     },
+     "seen 2-7": {
+      "mean": 18.78166088569815,
+      "per_seed": [
+       19.84,
+       20.31,
+       19.02,
+       19.81,
+       15.51,
+       17.76,
+       19.23
+      ]
+     }
+    },
+    "PLANT": {
+     "never seen": {
+      "mean": 1.3235058049148067,
+      "per_seed": [
+       1.82,
+       1.74,
+       0.99,
+       0.83,
+       1.28,
+       1.85,
+       0.75
+      ]
+     },
+     "seen 1-7": {
+      "mean": 4.281621806780018,
+      "per_seed": [
+       5.08,
+       3.84,
+       3.98,
+       4.28,
+       3.58,
+       5.87,
+       3.34
+      ]
+     },
+     "seen 8+": {
+      "mean": 48.51118617533196,
+      "per_seed": [
+       46.04,
+       50.74,
+       50.37,
+       47.34,
+       50.51,
+       48.43,
+       46.16
+      ]
+     },
+     "seen 8-49": {
+      "mean": 40.39515164068735,
+      "per_seed": [
+       38.24,
+       43.38,
+       40.75,
+       38.95,
+       43.12,
+       40.93,
+       37.39
+      ]
+     },
+     "seen 50-199": {
+      "mean": 76.55317049099432,
+      "per_seed": [
+       75.38,
+       74.53,
+       78.15,
+       76.9,
+       76.37,
+       75.73,
+       78.8
+      ]
+     },
+     "seen 200+": {
+      "mean": null,
+      "per_seed": []
+     },
+     "all": {
+      "mean": 27.179104502948547,
+      "per_seed": [
+       26.02,
+       28.15,
+       27.4,
+       26.71,
+       28.13,
+       28.28,
+       25.57
+      ]
+     },
+     "seen once": {
+      "mean": 0.9790528233151183,
+      "per_seed": [
+       0.73,
+       0.46,
+       1.73,
+       0.68,
+       1.91,
+       0.55,
+       0.8
+      ]
+     },
+     "seen 2-7": {
+      "mean": 5.662595341166771,
+      "per_seed": [
+       6.63,
+       5.36,
+       5.65,
+       5.54,
+       4.83,
+       6.9,
+       4.72
+      ]
+     }
+    },
+    "PLANT-D": {
+     "never seen": {
+      "mean": 21.28103631528289,
+      "per_seed": [
+       21.28,
+       21.28,
+       21.28,
+       21.28,
+       21.28,
+       21.28,
+       21.28
+      ]
+     },
+     "seen 1-7": {
+      "mean": 13.653453621033245,
+      "per_seed": [
+       13.76,
+       13.55,
+       12.77,
+       13.95,
+       13.57,
+       14.26,
+       13.71
+      ]
+     },
+     "seen 8+": {
+      "mean": 50.35771214496189,
+      "per_seed": [
+       48.65,
+       52.6,
+       53.19,
+       49.06,
+       49.54,
+       49.83,
+       49.63
+      ]
+     },
+     "seen 8-49": {
+      "mean": 43.98431139647001,
+      "per_seed": [
+       43.1,
+       46.26,
+       46.41,
+       41.44,
+       44.18,
+       44.33,
+       42.18
+      ]
+     },
+     "seen 50-199": {
+      "mean": 77.95460152973106,
+      "per_seed": [
+       75.96,
+       76.69,
+       80.6,
+       77.64,
+       78.35,
+       75.25,
+       81.18
+      ]
+     },
+     "seen 200+": {
+      "mean": null,
+      "per_seed": []
+     },
+     "all": {
+      "mean": 31.566563495556416,
+      "per_seed": [
+       30.09,
+       33.08,
+       32.07,
+       30.8,
+       32.16,
+       31.99,
+       30.77
+      ]
+     },
+     "seen once": {
+      "mean": 10.869763205828779,
+      "per_seed": [
+       10.38,
+       10.97,
+       10.42,
+       10.33,
+       11.77,
+       10.42,
+       11.79
+      ]
+     },
+     "seen 2-7": {
+      "mean": 16.713501474371036,
+      "per_seed": [
+       16.93,
+       17.28,
+       15.83,
+       16.7,
+       17.43,
+       16.48,
+       16.34
+      ]
+     }
+    },
+    "training-free (TF-2)": {
+     "never seen": {
+      "mean": 28.94877572959765,
+      "per_seed": [
+       28.95
+      ]
+     },
+     "seen 1-7": {
+      "mean": 23.635866641494818,
+      "per_seed": [
+       23.64
+      ]
+     },
+     "seen 8+": {
+      "mean": 37.17291189665565,
+      "per_seed": [
+       37.17
+      ]
+     },
+     "seen 8-49": {
+      "mean": 36.83239656585245,
+      "per_seed": [
+       36.83
+      ]
+     },
+     "seen 50-199": {
+      "mean": 49.80138169257341,
+      "per_seed": [
+       49.8
+      ]
+     },
+     "seen 200+": {
+      "mean": null,
+      "per_seed": []
+     },
+     "all": {
+      "mean": 28.825803098081863,
+      "per_seed": [
+       28.83
+      ]
+     },
+     "seen once": {
+      "mean": 20.37340619307832,
+      "per_seed": [
+       20.37
+      ]
+     },
+     "seen 2-7": {
+      "mean": 27.891006336658503,
+      "per_seed": [
+       27.89
+      ]
+     }
+    }
+   }
+  },
+  "llama8b": {
+   "seeds": 5,
+   "runs": [
+    {
+     "baseline": "tmp_codiesp_llama_s1/CODIESP/codiesp_icd10_classify_llama8b_s1",
+     "PLANT": "tmp_codiesp_llama_s1/CODIESP/codiesp_icd10_plantclassify_llama8b_s1",
+     "baseline + D": "runs_llama_v3/llama8b_s1/CODIESP/codiesp_icd10_classify_llama8b_s1_pd",
+     "PLANT-D": "runs_llama_v3/llama8b_s1/CODIESP/codiesp_icd10_plantclassify_llama8b_s1_pd"
+    },
+    {
+     "baseline": "tmp_codiesp_llama_s2/CODIESP/codiesp_icd10_classify_llama8b_s2",
+     "PLANT": "tmp_codiesp_llama_s2/CODIESP/codiesp_icd10_plantclassify_llama8b_s2",
+     "baseline + D": "runs_llama_v3/llama8b_s2/CODIESP/codiesp_icd10_classify_llama8b_s2_pd",
+     "PLANT-D": "runs_llama_v3/llama8b_s2/CODIESP/codiesp_icd10_plantclassify_llama8b_s2_pd"
+    },
+    {
+     "baseline": "tmp_codiesp_llama_s3/CODIESP/codiesp_icd10_classify_llama8b_s3",
+     "PLANT": "tmp_codiesp_llama_s3/CODIESP/codiesp_icd10_plantclassify_llama8b_s3",
+     "baseline + D": "runs_llama_v3/llama8b_s3/CODIESP/codiesp_icd10_classify_llama8b_s3_pd",
+     "PLANT-D": "runs_llama_v3/llama8b_s3/CODIESP/codiesp_icd10_plantclassify_llama8b_s3_pd"
+    },
+    {
+     "baseline": "tmp_codiesp_llama_s4/CODIESP/codiesp_icd10_classify_llama8b_s4",
+     "PLANT": "tmp_codiesp_llama_s4/CODIESP/codiesp_icd10_plantclassify_llama8b_s4",
+     "baseline + D": "runs_llama_v3/llama8b_s4/CODIESP/codiesp_icd10_classify_llama8b_s4_pd",
+     "PLANT-D": "runs_llama_v3/llama8b_s4/CODIESP/codiesp_icd10_plantclassify_llama8b_s4_pd"
+    },
+    {
+     "baseline": "tmp_codiesp_llama_s5/CODIESP/codiesp_icd10_classify_llama8b_s5",
+     "PLANT": "tmp_codiesp_llama_s5/CODIESP/codiesp_icd10_plantclassify_llama8b_s5",
+     "baseline + D": "runs_llama_v3/llama8b_s5/CODIESP/codiesp_icd10_classify_llama8b_s5_pd",
+     "PLANT-D": "runs_llama_v3/llama8b_s5/CODIESP/codiesp_icd10_plantclassify_llama8b_s5_pd"
+    }
+   ],
+   "tf": "RQ6-CODIESP-2026-11-25/box-e-trainfree/box/tf_codiesp/scores_Llama-3-1-8B-Instruct_zero.npz",
+   "scores": {
+    "baseline": {
+     "never seen": {
+      "mean": 0.563166412481481,
+      "per_seed": [
+       0.29,
+       0.66,
+       0.78,
+       0.66,
+       0.43
+      ]
+     },
+     "seen 1-7": {
+      "mean": 1.3931543993272388,
+      "per_seed": [
+       1.45,
+       1.56,
+       1.22,
+       1.43,
+       1.31
+      ]
+     },
+     "seen 8+": {
+      "mean": 19.145737122066073,
+      "per_seed": [
+       18.69,
+       19.1,
+       18.66,
+       19.7,
+       19.58
+      ]
+     },
+     "seen 8-49": {
+      "mean": 9.18865849564379,
+      "per_seed": [
+       9.69,
+       8.68,
+       9.54,
+       9.91,
+       8.12
+      ]
+     },
+     "seen 50-199": {
+      "mean": 30.75474956822107,
+      "per_seed": [
+       31.54,
+       31.17,
+       29.44,
+       31.83,
+       29.79
+      ]
+     },
+     "seen 200+": {
+      "mean": null,
+      "per_seed": []
+     },
+     "all": {
+      "mean": 13.89331419300777,
+      "per_seed": [
+       14.09,
+       13.35,
+       14.2,
+       14.13,
+       13.69
+      ]
+     },
+     "seen once": {
+      "mean": 0.2185792349726776,
+      "per_seed": [
+       0.27,
+       0.0,
+       0.27,
+       0.27,
+       0.27
+      ]
+     },
+     "seen 2-7": {
+      "mean": 1.615942028985507,
+      "per_seed": [
+       1.57,
+       1.62,
+       1.34,
+       1.85,
+       1.7
+      ]
+     }
+    },
+    "baseline + D": {
+     "never seen": {
+      "mean": 24.24479629959082,
+      "per_seed": [
+       24.24,
+       24.24,
+       24.24,
+       24.24,
+       24.24
+      ]
+     },
+     "seen 1-7": {
+      "mean": 13.073349537038714,
+      "per_seed": [
+       13.17,
+       12.51,
+       13.34,
+       13.18,
+       13.16
+      ]
+     },
+     "seen 8+": {
+      "mean": 24.960558864445755,
+      "per_seed": [
+       24.76,
+       23.57,
+       25.55,
+       24.39,
+       26.52
+      ]
+     },
+     "seen 8-49": {
+      "mean": 25.4456216917614,
+      "per_seed": [
+       25.03,
+       22.27,
+       28.33,
+       27.17,
+       24.42
+      ]
+     },
+     "seen 50-199": {
+      "mean": 34.088082901554394,
+      "per_seed": [
+       34.93,
+       33.79,
+       32.94,
+       35.93,
+       32.85
+      ]
+     },
+     "seen 200+": {
+      "mean": null,
+      "per_seed": []
+     },
+     "all": {
+      "mean": 20.550300265076878,
+      "per_seed": [
+       20.91,
+       19.78,
+       20.71,
+       20.89,
+       20.46
+      ]
+     },
+     "seen once": {
+      "mean": 9.9408014571949,
+      "per_seed": [
+       10.1,
+       9.47,
+       9.83,
+       10.2,
+       10.1
+      ]
+     },
+     "seen 2-7": {
+      "mean": 18.02418909592823,
+      "per_seed": [
+       17.98,
+       18.38,
+       18.1,
+       18.02,
+       17.64
+      ]
+     }
+    },
+    "PLANT": {
+     "never seen": {
+      "mean": 1.5298570024597422,
+      "per_seed": [
+       0.81,
+       0.27,
+       2.82,
+       2.68,
+       1.06
+      ]
+     },
+     "seen 1-7": {
+      "mean": 4.941657712899543,
+      "per_seed": [
+       5.51,
+       3.72,
+       5.47,
+       5.67,
+       4.34
+      ]
+     },
+     "seen 8+": {
+      "mean": 43.21413250043501,
+      "per_seed": [
+       43.74,
+       32.33,
+       46.43,
+       48.96,
+       44.61
+      ]
+     },
+     "seen 8-49": {
+      "mean": 36.6539290434511,
+      "per_seed": [
+       39.18,
+       26.58,
+       38.0,
+       43.0,
+       36.51
+      ]
+     },
+     "seen 50-199": {
+      "mean": 66.09844559585491,
+      "per_seed": [
+       61.71,
+       48.98,
+       74.47,
+       73.39,
+       71.93
+      ]
+     },
+     "seen 200+": {
+      "mean": null,
+      "per_seed": []
+     },
+     "all": {
+      "mean": 25.58188118577157,
+      "per_seed": [
+       25.7,
+       20.4,
+       26.89,
+       28.96,
+       25.95
+      ]
+     },
+     "seen once": {
+      "mean": 0.7987249544626592,
+      "per_seed": [
+       0.75,
+       0.82,
+       1.5,
+       0.55,
+       0.38
+      ]
+     },
+     "seen 2-7": {
+      "mean": 5.6570487483530965,
+      "per_seed": [
+       5.7,
+       4.15,
+       6.04,
+       7.28,
+       5.11
+      ]
+     }
+    },
+    "PLANT-D": {
+     "never seen": {
+      "mean": 24.24479629959082,
+      "per_seed": [
+       24.24,
+       24.24,
+       24.24,
+       24.24,
+       24.24
+      ]
+     },
+     "seen 1-7": {
+      "mean": 13.921750860022463,
+      "per_seed": [
+       14.27,
+       13.88,
+       14.36,
+       13.64,
+       13.45
+      ]
+     },
+     "seen 8+": {
+      "mean": 47.46595914102902,
+      "per_seed": [
+       48.21,
+       38.65,
+       49.9,
+       52.2,
+       48.37
+      ]
+     },
+     "seen 8-49": {
+      "mean": 43.103918623587745,
+      "per_seed": [
+       45.99,
+       35.94,
+       43.53,
+       48.11,
+       41.96
+      ]
+     },
+     "seen 50-199": {
+      "mean": 67.83246977547496,
+      "per_seed": [
+       64.84,
+       56.37,
+       73.58,
+       75.08,
+       69.29
+      ]
+     },
+     "seen 200+": {
+      "mean": null,
+      "per_seed": []
+     },
+     "all": {
+      "mean": 31.04285612323644,
+      "per_seed": [
+       31.41,
+       27.62,
+       32.58,
+       33.01,
+       30.61
+      ]
+     },
+     "seen once": {
+      "mean": 10.132058287795994,
+      "per_seed": [
+       9.92,
+       10.01,
+       10.38,
+       9.58,
+       10.77
+      ]
+     },
+     "seen 2-7": {
+      "mean": 17.5608005521049,
+      "per_seed": [
+       18.64,
+       17.71,
+       17.93,
+       17.73,
+       15.8
+      ]
+     }
+    },
+    "training-free (TF-0)": {
+     "never seen": {
+      "mean": 27.37746398705303,
+      "per_seed": [
+       27.38
+      ]
+     },
+     "seen 1-7": {
+      "mean": 26.322852085379324,
+      "per_seed": [
+       26.32
+      ]
+     },
+     "seen 8+": {
+      "mean": 44.805410265215855,
+      "per_seed": [
+       44.81
+      ]
+     },
+     "seen 8-49": {
+      "mean": 42.68503589275648,
+      "per_seed": [
+       42.69
+      ]
+     },
+     "seen 50-199": {
+      "mean": 55.91537132987909,
+      "per_seed": [
+       55.92
+      ]
+     },
+     "seen 200+": {
+      "mean": null,
+      "per_seed": []
+     },
+     "all": {
+      "mean": 33.21614216649298,
+      "per_seed": [
+       33.22
+      ]
+     },
+     "seen once": {
+      "mean": 18.620218579234972,
+      "per_seed": [
+       18.62
+      ]
+     },
+     "seen 2-7": {
+      "mean": 31.060637430202643,
+      "per_seed": [
+       31.06
+      ]
+     }
+    }
+   }
+  }
+ },
+ "bands": {
+  "never seen": {
+   "codes_in_test_gold": 617,
+   "test_cases": 219,
+   "gold_pairs": 693,
+   "codes_in_band": 617
+  },
+  "seen 1-7": {
+   "codes_in_test_gold": 722,
+   "test_cases": 243,
+   "gold_pairs": 1348,
+   "codes_in_band": 2153
+  },
+  "seen 8+": {
+   "codes_in_test_gold": 175,
+   "test_cases": 247,
+   "gold_pairs": 1680,
+   "codes_in_band": 177
+  },
+  "seen 8-49": {
+   "codes_in_test_gold": 165,
+   "test_cases": 240,
+   "gold_pairs": 1269,
+   "codes_in_band": 167
+  },
+  "seen 50-199": {
+   "codes_in_test_gold": 10,
+   "test_cases": 193,
+   "gold_pairs": 411,
+   "codes_in_band": 10
+  },
+  "seen 200+": {
+   "codes_in_test_gold": 0,
+   "test_cases": 0,
+   "gold_pairs": 0,
+   "codes_in_band": 0
+  },
+  "all": {
+   "codes_in_test_gold": 1514,
+   "test_cases": 250,
+   "gold_pairs": 3721,
+   "codes_in_band": 2947
+  },
+  "seen once": {
+   "codes_in_test_gold": 260,
+   "test_cases": 183,
+   "gold_pairs": 358,
+   "codes_in_band": 1373
+  },
+  "seen 2-7": {
+   "codes_in_test_gold": 462,
+   "test_cases": 230,
+   "gold_pairs": 990,
+   "codes_in_band": 780
+  }
+ }
+}

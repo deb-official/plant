@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "PLANT: Pretraining Attention via Learning-to-Rank"
+repository-code: "https://github.com/deb-official/plant"
+url: "https://debjyoti.org/plant/"
+license: Apache-2.0
+authors:
+  - family-names: "Saha Roy"
+    given-names: "Debjyoti"
+  - family-names: "Wallace"
+    given-names: "Byron C."
+  - family-names: "Aslam"
+    given-names: "Javed A."
+preferred-citation:
+  type: conference-paper
+  title: "Don't Pay Attention, PLANT It: Pretraining Attention via Learning-to-Rank"
+  authors:
+    - family-names: "Saha Roy"
+      given-names: "Debjyoti"
+    - family-names: "Wallace"
+      given-names: "Byron C."
+    - family-names: "Aslam"
+      given-names: "Javed A."
+  collection-title: "Advances in Neural Information Processing Systems"
+  year: 2026
+  url: "https://arxiv.org/abs/2410.23066"

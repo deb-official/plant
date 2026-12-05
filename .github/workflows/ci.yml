@@ -1,0 +1,65 @@
+# Unit tests and the end-to-end smoke test (the five stages on a tiny model and synthetic data), on CPU.
+name: CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: pytest (CPU, Python 3.11)
+    runs-on: ubuntu-latest
+    timeout-minutes: 150   # unit tests took 37 min and the smoke test 6 min on an 8-core cluster CPU node
+    env:
+      PIP_DISABLE_PIP_VERSION_CHECK: "1"
+      HF_HUB_OFFLINE: "1"          # nothing is downloaded from the Hugging Face Hub
+      TRANSFORMERS_OFFLINE: "1"
+      HF_DATASETS_OFFLINE: "1"
+      WANDB_MODE: disabled
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: |
+            settings.ini
+            requirements/constraints.txt
+
+      - name: Install torch 2.7.0 (CPU build)
+        run: python -m pip install torch==2.7.0 torchvision==0.22.0 --index-url https://download.pytorch.org/whl/cpu
+
+      - name: Install the package with the tested versions
+        id: install
+        # The CPU torch above (2.7.0+cpu) satisfies the constraint torch==2.7.0, so pip keeps it; triton==3.3.0 is
+        # never installed, since only the CUDA builds of torch depend on it.
+        run: python -m pip install -e . -c requirements/constraints.txt
+
+      - name: Versions
+        run: |
+          python -c "import sys, torch, transformers, peft, accelerate, bitsandbytes, numpy; print(sys.version.split()[0], 'torch', torch.__version__, 'transformers', transformers.__version__, 'peft', peft.__version__, 'accelerate', accelerate.__version__, 'bitsandbytes', bitsandbytes.__version__, 'numpy', numpy.__version__)"
+          bash --version | head -1
+
+      - name: Unit tests
+        run: pytest
+
+      - name: Smoke test (the five stages end to end)
+        if: ${{ !cancelled() && steps.install.outcome == 'success' }}   # also after failed unit tests
+        run: pytest -m smoke --basetemp="${{ runner.temp }}/smoke"
+
+      - name: Upload the smoke test's stage logs
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: smoke-logs
+          path: ${{ runner.temp }}/smoke/**/home/codiesp_logs/
+          if-no-files-found: ignore
