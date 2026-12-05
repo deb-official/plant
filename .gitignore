@@ -156,3 +156,6 @@ results_eurlex/
 scripts/train_free_cache/
 scripts/macro_f1_plot.png
 scripts/macro_f1_plot.txt
+
+# private working files of a clone (notes, drafts, cluster job scripts); never committed
+/local/
